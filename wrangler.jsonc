@@ -1,0 +1,23 @@
+{
+  "name": "stranger-chat",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHAT_LOBBY",
+        "class_name": "ChatLobby"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["ChatLobby"]
+    }
+  ]
+}

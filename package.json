@@ -1,0 +1,13 @@
+{
+  "name": "stranger-chat-cloudflare",
+  "version": "1.0.0",
+  "description": "Anonymous stranger chat with Cloudflare geolocation and gender filters (Workers + Durable Objects)",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
